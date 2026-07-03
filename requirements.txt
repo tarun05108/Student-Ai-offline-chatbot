@@ -1,0 +1,16 @@
+# ─────────────────────────────────────────────────────────────
+#  Student AI Chatbot - Python Dependencies
+# ─────────────────────────────────────────────────────────────
+#
+#  Install with:  pip install -r requirements.txt
+#
+# ─────────────────────────────────────────────────────────────
+
+# Flask: The web framework that powers our backend server
+Flask>=3.0.0
+
+# Requests: Used to make HTTP calls to the local Ollama API
+requests>=2.31.0
+
+# python-dotenv: Loads environment variables from the .env file
+python-dotenv>=1.0.0
